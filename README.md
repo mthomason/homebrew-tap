@@ -10,7 +10,7 @@ Official [Homebrew](https://brew.sh) tap for [**MAD Designer**](https://github.c
 brew install mthomason/tap/objective-morality
 ```
 
-The formula installs the Python package in an isolated Homebrew virtualenv and exposes the `morals` command. It has no third-party runtime dependencies.
+The formula installs the Python package in an isolated Homebrew virtualenv and exposes the `morals` command. The engine and the one-shot commands have no third-party runtime dependencies; the formula also installs the optional `interactive` extra (Questionary and its dependencies) so `morals new --interactive` works by default.
 
 ### MAD Designer
 

@@ -1,8 +1,18 @@
 # Michael Thomason's Homebrew Tap
 
-Official [Homebrew](https://brew.sh) tap for [**MAD Designer**](https://github.com/mthomason/MAD) — an open-source ad-hoc SQL query builder, banded report layout designer, and viewer for macOS (`AppKit`).
+Official [Homebrew](https://brew.sh) tap for [**MAD Designer**](https://github.com/mthomason/MAD) and [**Objective Morality**](https://github.com/mthomason/ObjectiveMorality).
 
 ## Install
+
+### Objective Morality
+
+```sh
+brew install mthomason/tap/objective-morality
+```
+
+The formula installs the Python package in an isolated Homebrew virtualenv and exposes the `morals` command. It has no third-party runtime dependencies.
+
+### MAD Designer
 
 ```sh
 brew install --cask mthomason/tap/mad-designer
@@ -17,6 +27,9 @@ brew install --cask mad-designer
 
 ## Links
 
-- **Repository:** [github.com/mthomason/MAD](https://github.com/mthomason/MAD)
-- **macOS Documentation:** [docs.everydayapps.com/macos.html](https://docs.everydayapps.com/macos.html)
-- **Releases & Sample Reports:** [github.com/mthomason/MAD/releases](https://github.com/mthomason/MAD/releases)
+- **MAD repository:** [github.com/mthomason/MAD](https://github.com/mthomason/MAD)
+- **MAD documentation:** [docs.everydayapps.com/macos.html](https://docs.everydayapps.com/macos.html)
+- **MAD releases:** [github.com/mthomason/MAD/releases](https://github.com/mthomason/MAD/releases)
+- **Objective Morality repository:** [github.com/mthomason/ObjectiveMorality](https://github.com/mthomason/ObjectiveMorality)
+- **Objective Morality documentation:** [om.everydayapps.com](https://om.everydayapps.com/)
+- **Objective Morality releases:** [github.com/mthomason/ObjectiveMorality/releases](https://github.com/mthomason/ObjectiveMorality/releases)
